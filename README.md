@@ -4,7 +4,7 @@ Warm tones. Zero visual noise. - [Flynt](https://flynt-theme.github.io/flynt) fo
 
 ## Install
 
-Double-click `flynt-dark.itermcolors` or `flynt-light.itermcolors` to import, or use **iTerm2 - Settings - Profiles - Colors - Color Presets - Import**.
+Double-click `themes/flynt-dark.itermcolors` or `themes/flynt-light.itermcolors` to import, or use **iTerm2 - Settings - Profiles - Colors - Color Presets - Import**.
 
 Then select **Flynt Dark** or **Flynt Light** from the Color Presets dropdown.
 
@@ -14,7 +14,7 @@ Themes are generated from [`theme.itermcolors.tmpl`](theme.itermcolors.tmpl) usi
 
 ```sh
 brew tap flynt-theme/tap && brew install strike
-strike build theme.itermcolors.tmpl --out dist/
+strike build theme.itermcolors.tmpl --out themes/
 ```
 
 ## License
