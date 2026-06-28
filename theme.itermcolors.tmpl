@@ -1,0 +1,71 @@
+---
+output: flynt-{{ .variant }}.itermcolors
+---
+{{- define "color" -}}
+<dict>
+			<key>Alpha Component</key>
+			<real>1</real>
+			<key>Blue Component</key>
+			<real>{{ hexchan . "b" }}</real>
+			<key>Color Space</key>
+			<string>sRGB</string>
+			<key>Green Component</key>
+			<real>{{ hexchan . "g" }}</real>
+			<key>Red Component</key>
+			<real>{{ hexchan . "r" }}</real>
+		</dict>
+{{- end -}}
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Ansi 0 Color</key>
+	{{ if eq .variant "dark" }}{{ template "color" .bg2 }}{{ else }}{{ template "color" .tx2 }}{{ end }}
+	<key>Ansi 1 Color</key>
+	{{ template "color" .ember }}
+	<key>Ansi 2 Color</key>
+	{{ template "color" .fern }}
+	<key>Ansi 3 Color</key>
+	{{ template "color" .amber }}
+	<key>Ansi 4 Color</key>
+	{{ template "color" .delft }}
+	<key>Ansi 5 Color</key>
+	{{ template "color" .plum }}
+	<key>Ansi 6 Color</key>
+	{{ template "color" .teal }}
+	<key>Ansi 7 Color</key>
+	{{ if eq .variant "dark" }}{{ template "color" .tx3 }}{{ else }}{{ template "color" .bg2 }}{{ end }}
+	<key>Ansi 8 Color</key>
+	{{ if eq .variant "dark" }}{{ template "color" .bg4 }}{{ else }}{{ template "color" .tx }}{{ end }}
+	<key>Ansi 9 Color</key>
+	{{ template "color" .ember }}
+	<key>Ansi 10 Color</key>
+	{{ template "color" .moss }}
+	<key>Ansi 11 Color</key>
+	{{ template "color" .amber }}
+	<key>Ansi 12 Color</key>
+	{{ template "color" .delft }}
+	<key>Ansi 13 Color</key>
+	{{ template "color" .iris }}
+	<key>Ansi 14 Color</key>
+	{{ template "color" .teal }}
+	<key>Ansi 15 Color</key>
+	{{ if eq .variant "dark" }}{{ template "color" .tx }}{{ else }}{{ template "color" .bg }}{{ end }}
+	<key>Background Color</key>
+	{{ template "color" .bg }}
+	<key>Bold Color</key>
+	{{ template "color" .tx3 }}
+	<key>Cursor Color</key>
+	{{ template "color" .amber }}
+	<key>Cursor Text Color</key>
+	{{ template "color" .bg }}
+	<key>Foreground Color</key>
+	{{ template "color" .tx4 }}
+	<key>Link Color</key>
+	{{ template "color" .delft }}
+	<key>Selected Text Color</key>
+	{{ template "color" .tx }}
+	<key>Selection Color</key>
+	{{ template "color" .bg4 }}
+</dict>
+</plist>

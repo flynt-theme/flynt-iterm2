@@ -1,0 +1,22 @@
+# Flynt for iTerm2
+
+Warm tones. Zero visual noise. - [Flynt](https://flynt-theme.github.io/flynt) for [iTerm2](https://iterm2.com).
+
+## Install
+
+Double-click `flynt-dark.itermcolors` or `flynt-light.itermcolors` to import, or use **iTerm2 - Settings - Profiles - Colors - Color Presets - Import**.
+
+Then select **Flynt Dark** or **Flynt Light** from the Color Presets dropdown.
+
+## Building from source
+
+Themes are generated from [`theme.itermcolors.tmpl`](theme.itermcolors.tmpl) using [strike](https://github.com/flynt-theme/strike).
+
+```sh
+brew tap flynt-theme/tap && brew install strike
+strike build theme.itermcolors.tmpl --out dist/
+```
+
+## License
+
+MIT - [Flynt Theme](https://github.com/flynt-theme)
