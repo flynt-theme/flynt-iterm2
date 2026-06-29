@@ -46,7 +46,7 @@ output: flynt-{{ .variant }}.itermcolors
 	<key>Ansi 12 Color</key>
 	{{ template "color" .delft }}
 	<key>Ansi 13 Color</key>
-	{{ template "color" .iris }}
+	{{ template "color" (index (index .shades "plum") "300") }}
 	<key>Ansi 14 Color</key>
 	{{ template "color" .teal }}
 	<key>Ansi 15 Color</key>

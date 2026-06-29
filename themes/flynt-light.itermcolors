@@ -176,13 +176,13 @@
 			<key>Alpha Component</key>
 			<real>1</real>
 			<key>Blue Component</key>
-			<real>0.7059</real>
+			<real>0.6510</real>
 			<key>Color Space</key>
 			<string>sRGB</string>
 			<key>Green Component</key>
-			<real>0.2353</real>
+			<real>0.4588</real>
 			<key>Red Component</key>
-			<real>0.3765</real>
+			<real>0.8196</real>
 		</dict>
 	<key>Ansi 14 Color</key>
 	<dict>
