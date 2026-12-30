@@ -1,6 +1,7 @@
 ---
 output: flynt-{{ .variant }}.itermcolors
 ---
+{{- $bright := "300" }}{{- if eq .variant "light" }}{{- $bright = "700" }}{{- end -}}
 {{- define "color" -}}
 <dict>
 			<key>Alpha Component</key>
@@ -20,11 +21,11 @@ output: flynt-{{ .variant }}.itermcolors
 <plist version="1.0">
 <dict>
 	<key>Ansi 0 Color</key>
-	{{ if eq .variant "dark" }}{{ template "color" .bg2 }}{{ else }}{{ template "color" .tx2 }}{{ end }}
+	{{ template "color" .bg2 }}
 	<key>Ansi 1 Color</key>
 	{{ template "color" .ember }}
 	<key>Ansi 2 Color</key>
-	{{ template "color" .fern }}
+	{{ template "color" .moss }}
 	<key>Ansi 3 Color</key>
 	{{ template "color" .amber }}
 	<key>Ansi 4 Color</key>
@@ -34,33 +35,33 @@ output: flynt-{{ .variant }}.itermcolors
 	<key>Ansi 6 Color</key>
 	{{ template "color" .teal }}
 	<key>Ansi 7 Color</key>
-	{{ if eq .variant "dark" }}{{ template "color" .tx3 }}{{ else }}{{ template "color" .bg2 }}{{ end }}
+	{{ template "color" .tx2 }}
 	<key>Ansi 8 Color</key>
-	{{ if eq .variant "dark" }}{{ template "color" .bg4 }}{{ else }}{{ template "color" .tx }}{{ end }}
+	{{ template "color" .bg5 }}
 	<key>Ansi 9 Color</key>
-	{{ template "color" .ember }}
+	{{ template "color" (index (index .shades "ember") $bright) }}
 	<key>Ansi 10 Color</key>
-	{{ template "color" .moss }}
+	{{ template "color" (index (index .shades "moss") $bright) }}
 	<key>Ansi 11 Color</key>
-	{{ template "color" .amber }}
+	{{ template "color" (index (index .shades "amber") $bright) }}
 	<key>Ansi 12 Color</key>
-	{{ template "color" .delft }}
+	{{ template "color" (index (index .shades "delft") $bright) }}
 	<key>Ansi 13 Color</key>
-	{{ if eq .variant "dark" }}{{ template "color" (index (index .shades "plum") "300") }}{{ else }}{{ template "color" (index (index .shades "plum") "700") }}{{ end }}
+	{{ template "color" (index (index .shades "plum") $bright) }}
 	<key>Ansi 14 Color</key>
-	{{ template "color" .teal }}
+	{{ template "color" (index (index .shades "teal") $bright) }}
 	<key>Ansi 15 Color</key>
-	{{ if eq .variant "dark" }}{{ template "color" .tx }}{{ else }}{{ template "color" .bg }}{{ end }}
+	{{ template "color" .tx }}
 	<key>Background Color</key>
 	{{ template "color" .bg }}
 	<key>Bold Color</key>
-	{{ template "color" .tx3 }}
+	{{ template "color" .tx }}
 	<key>Cursor Color</key>
 	{{ template "color" .amber }}
 	<key>Cursor Text Color</key>
 	{{ template "color" .bg }}
 	<key>Foreground Color</key>
-	{{ template "color" .tx4 }}
+	{{ template "color" .tx2 }}
 	<key>Link Color</key>
 	{{ template "color" .delft }}
 	<key>Selected Text Color</key>
