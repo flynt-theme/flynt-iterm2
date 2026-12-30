@@ -2,6 +2,8 @@
 
 Warm tones. Zero visual noise. - [Flynt](https://flynt-theme.github.io/flynt) for [iTerm2](https://iterm2.com).
 
+![Flynt light and dark](assets/screenshot.png)
+
 ## Install
 
 Double-click `themes/flynt-dark.itermcolors` or `themes/flynt-light.itermcolors` to import, or use **iTerm2 - Settings - Profiles - Colors - Color Presets - Import**.
